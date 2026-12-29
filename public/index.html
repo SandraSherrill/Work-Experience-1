@@ -23,6 +23,21 @@
           <li><a href="contact.html">Contact</a></li>
           <li><a class="btn" href="contact.html">Book a demo</a></li>
         </ul>
+        <button class="btn__menu" aria-controls="site-menu">
+          <span class="sr-only">Toggle navigation</span>
+          <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="site-menu" class="menu">
+          <ul class="menu-list">
+            <li><a href="#playbook" onclick="closeMenu()">Growth playbook</a></li>
+            <li><a class="button" href="features.html" onclick="closeMenu()">Features</a></li>
+            <li><a href="pricing.html "onclick="closeMenu()">Pricing</a></li>
+            <li><a href="about.html" onclick="closeMenu()">About</a></li>
+            <li><a href="contact.html" onclick="closeMenu()">Contact</a></li>
+            <li><a class="btn" href="contact.html" onclick="closeMenu()">Book a demo</a></li>
+          </ul>
+       </nav>
       </nav>
     </div>
   </header>
