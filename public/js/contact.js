@@ -1,7 +1,6 @@
 const form = document.getElementById('contact-form');
 const statusEl = document.getElementById('form-status');
-const button = document.querySelector(".btn__menu");
-const menu = document.querySelector("#site-menu");
+
 
 
 
@@ -38,8 +37,3 @@ form.addEventListener('submit', async (event) => {
   }
 });
 
-button.addEventListener("click", () => {
-  const isOpen =
-  menu.classList.toggle("is-open");
-  button.setAttribute("aria-expanded", isOpen);
-});

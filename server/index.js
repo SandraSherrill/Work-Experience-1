@@ -1,6 +1,8 @@
 const path = require('path');
 const express = require('express');
 const { sendToSupport } = require('./support');
+const button = document.querySelector(".btn__menu");
+const menu = document.querySelector("#site-menu");
 
 const app = express();
 const PORT = process.env.PORT || 3000;
@@ -24,4 +26,10 @@ app.post('/contact', (req, res) => {
 
 app.listen(PORT, () => {
   console.log(`Calico Media site running at http://localhost:${PORT}`);
+});
+
+button.addEventListener("click", () => {
+  const isOpen =
+  menu.classList.toggle("is-open");
+  button.setAttribute("aria-expanded", isOpen);
 });
